@@ -1,0 +1,8 @@
+com\frameworkPart2\pageObject\CheckOutPage.class
+com\frameworkPart2\pageObject\CartPage.class
+com\farmeworkPart3\resources\ExtentReporterNG.class
+com\frameworkPart2\AbstractComponents\AbstractComponents.class
+com\frameworkPart2\pageObject\LandingPage.class
+com\frameworkPart2\pageObject\ProductCatalogue.class
+com\frameworkPart2\AbstractComponents\OrderPage.class
+com\frameworkPart2\pageObject\ConfirmationPage.class
